@@ -2,11 +2,9 @@
    outline: 2px solid red;
 } */
 
-
-li {
-  list-style: none;
+.content-quote {
+  text-align: center;
 }
-
 .attribution {
   text-align: right;
 }
