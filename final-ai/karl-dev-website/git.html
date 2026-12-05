@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karl.dev | Git</title>
+    <link rel="stylesheet" href="style(4).css">
+    <meta name="theme-color" content="#f6a623">
+    <meta name="description" content="A beginner-friendly guide to HTML, CSS, JavaScript, Git, and web development learning resources.">
+    <link rel="icon" href="./images/favicon/favicon.ico">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="header-container">
+        <div class="header-container-item">
+            <a class="home" href="index(5).html" >
+                <img src="./images/home.png" alt="Home" width="190" height="100">
+            </a>
+        </div>
+        <nav class="header-container-nav" aria-label="Main navigation">
+            <ul class="nav-links-container">
+                <li>
+                    <a href="HTML(1).html" >HTML</a>
+                </li>
+                <li>
+                    <a href="CSS(1).html" >CSS</a>
+                </li>
+                <li>
+                    <a href="javascript(1).html" >JavaScript</a>
+                </li>
+                <li>
+                    <a href="git.html"  aria-current="page">Git</a>
+                </li>
+                <li>
+                    <a href="learningresource.html" >Learning Resources</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="content-main-container" id="main-content">
+        <div class="content-quote">
+            <blockquote>
+                <p>
+                    "The stupid content tracker."
+                </p>
+            </blockquote>
+            <p class="attribution">—— Linus Torvalds</p>
+        </div>
+
+        <div class="content-intro">
+            <div>
+                <h1>What is Git?</h1>
+                <p>Git is a save button for your files (HTML, CSS, JavaScript) and directories (folders). It is a
+                    version control system, a tool that tracks changes to your files over time. You can view past
+                    versions and correct mistakes. <a href="https://www.theodinproject.com/lessons/foundations-introduction-to-git" target="_blank" rel="noopener">(top)</a></p>
+            </div>
+            <div>
+                <img src="./images/git.png" alt="Git logo" width="300" height="300">
+                <p><a href="https://share.google/Xz033OJhdfXypy2Jd" target="_blank" rel="noopener noreferrer">(Devian Art)</a></p>
+            </div>
+        </div>
+
+        <div class="content-materials">
+            <div>
+                <h2>Basic Git Commands</h2>
+                <p>We will familiarize ourselves with the basic git commands. These are the commands that we will use
+                    most of the time.</p>
+                <dl>
+                    <dt>
+                        <span class="font-code">git status</span>
+                    </dt>
+                    <dd><span class="font-code">git status</span> shows the status of the working tree. <a href="https://git-scm.com/docs/git-status" target="_blank" rel="noopener">(git)</a></dd>
+                    <dt>
+                        <span class="font-code">git add .</span>
+                    </dt>
+                    <dd><span class="font-code">git add .</span> is used to add file contents to the index. <a href="https://git-scm.com/docs/git-add" target="_blank" rel="noopener">(git)</a></dd>
+                    <dt>
+                        <span class="font-code">git commit</span>
+                    </dt>
+                    <dd><span class="font-code">git commit</span> is used to record the changes you have made in the
+                        repository. <a href="https://git-scm.com/docs/git-commit" target="_blank" rel="noopener">(git)</a></dd>
+                    <dt>
+                        <span class="font-code">git pull</span>
+                    </dt>
+                    <dd><span class="font-code">git pull</span> is used to download new changes from another repository
+                        or branch and merges them into your current branch. <a href="https://git-scm.com/docs/git-pull" target="_blank" rel="noopener">(git)</a></dd>
+                    <dt>
+                        <span class="font-code">git push</span>
+                    </dt>
+                    <dd><span class="font-code">git push</span> is used to upload your local commits and branch to another repository. <a href="https://git-scm.com/docs/git-push" target="_blank" rel="noopener">(git)</a></dd>
+                </dl>
+            </div>
+        </div>
+        <div class="content-additionalresources">
+            <div class="content-additionalresource-first">
+                <h2>Want to learn more?</h2>
+                <p>Check out Programming with Mosh's Git tutorial for beginners.</p>
+            </div>
+            <div class="content-additionalresource-second">
+                <iframe loading="lazy" width="560" height="315" src="https://www.youtube.com/embed/8JJ101D3knE?si=Mx6MzHms_-TRRO5b"
+                    title="Web development video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+        <div class="main-container-item-signup">
+            <div id="message" class="form-status" role="status" aria-live="polite"></div>
+            <form action="#" method="post" id="myForm">
+                <fieldset>
+                    <legend>Join the newsletter</legend>
+
+                    <div class="form-row">
+                        <label for="firstname">First Name: </label>
+                        <input id="firstname" type="text" name="firstname" placeholder="Juan" autocomplete="given-name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="lastname">Last Name: </label>
+                        <input id="lastname" type="text" name="lastname" placeholder="Dela Cruz" autocomplete="family-name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email: </label>
+                        <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="suggestion">Suggestions: </label>
+                        <textarea id="suggestion" name="suggestion" rows="4"></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="spacer"></div>
+                        <button type="submit">Subscribe</button>
+                    </div>
+                </fieldset>
+            </form>
+
+            <div>
+                <h2>Subscribe to our Newsletter!</h2>
+                <p>Stay up to date with the latest happenings in my journey as a Computer Science student.</p>
+            </div>
+        </div>
+    </main>
+    <footer class="footer-container">
+        <div class="footer-container-item">
+            <p>&copy; John Karl 2026</p>
+        </div>
+    </footer>
+    <script src="form.js"></script>
+</body>
+
+</html>
