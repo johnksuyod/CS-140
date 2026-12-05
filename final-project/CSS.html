@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karl.dev</title>
+    <title>Karl.dev | CSS</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="./images/favicon/favicon.ico">
 </head>
@@ -43,13 +43,15 @@
                     "Take time to learn the closest thing that we have to a SUPERPOWER - Code"
                 </p>
             </blockquote>
-            <p>—— Sharen Eddings</p>
+            <p class="attribution">—— Sharen Eddings</p>
         </div>
 
         <div class="content-intro">
             <div>
                 <h1>What is CSS?</h1>
-                <p>Some text explanation about CSS</p>
+                <p>CSS (Cascading Style Sheets) is the language used to design webpages. It controls how HTML elements
+                    appear on your screen, including the visuals, design, and page layout.</p>
+                <p>In this section, we will learn the basic syntax structure and how to add CSS to an HTML document.</p>
             </div>
             <div>
                 <img src="./images/css.png" alt="html" width="300" height="300">
@@ -58,8 +60,22 @@
 
         <div class="content-materials">
             <div>
-                <h2>Basic Syntax</h2>
-                <p>some text about basic css syntax</p>
+                <h2>CSS Syntax Structure</h2>
+                <img src="./images/css-syntax-structure.png" alt="CSS Syntax Structure" width="100%">
+                <dl>
+                    <dt>Selector</dt>
+                    <dd>Selectors are used to target the HTML elements you want to style. There are different types of
+                        selectors; if you want to know more about them, check out the video at the end of this webpage.
+                    </dd>
+                    <dt>Property</dt>
+                    <dd>A property is the parameter that lets you style the selected HTML element in a specific manner.
+                        In the image above, the <span class="font-code">font-family</span> property was used to set the
+                        font.</dd>
+                    <dt>Value</dt>
+                    <dd>The value can take several forms, depending on the property that was selected. It could be a
+                        number, a keyword, a function, or a combination of values. Some use units, while others don't.
+                    </dd>
+                </dl>
                 <h2>Adding CSS to HTML</h2>
                 <p>There are several ways to add CSS to HTML:</p>
                 <ul>
@@ -71,33 +87,39 @@
             <div>
                 <h3 id="externalcss">External CSS</h3>
                 <div>
-                    <img src="#" alt="external css example" width="300" height="300">
+                    <img src="./images/external-css.png" alt="external css example" width="100%">
                 </div>
-                <p>Some explanation about External CSS </p>
-                
+                <p>We can use external CSS by linking an external CSS file to an HTML document using the <span
+                        class="font-code">&lt;link&gt;</span> tag and adding it inside the <span
+                        class="font-code">&lt;head&gt;</span> element.</p>
+
                 <h3 id="internalcss">Internal CSS</h3>
                 <div>
-                    <img src="#" alt="internal css example" width="300" height="300">
+                    <img src="./images/internal-css.png" alt="external css example" width="100%">
                 </div>
-                <p>Some explanation about Internal CSS </p>
+                <p>We can use internal CSS by adding a <span class="font-code">&lt;style&gt;</span> element inside the
+                    <span class="font-code">&lt;head&gt;</span> element.</p>
 
                 <h3 id="inlinecss">Inline CSS</h3>
                 <div>
-                    <img src="#" alt="inline css example" width="300" height="300">
+                    <img src="./images/inline-css.png" alt="inline css example" width="100%">
                 </div>
-                <p>Some explanation about Inline CSS </p>
-                
+                <p>Inline CSS is CSS added directly inside an HTML element..</p>
+
             </div>
         </div>
         <div class="content-additionalresources">
-                <div class="content-additionalresource-first">
-                    <h2>Want to learn more?</h2>
-                    <p>Check out this free CSS course from freeCodeCamp!</p>
-                </div>
-                <div class="content-additionalresource-second">
-                    <iframe width="400" height="315" src="https://www.youtube.com/embed/OXGznpKZ_sA?si=McfYHUVNNbwUojOf" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
+            <div class="content-additionalresource-first">
+                <h2>Want to learn more?</h2>
+                <p>Check out this free CSS course from freeCodeCamp!</p>
             </div>
+            <div class="content-additionalresource-second">
+                <iframe width="400" height="315" src="https://www.youtube.com/embed/OXGznpKZ_sA?si=McfYHUVNNbwUojOf"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
         <div class="content-signup">
             <form action="#" method="get" id="newsLetter">
                 <fieldset>

@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karl.dev</title>
+    <title>Karl.dev | HTML</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="./images/favicon/favicon.ico">
 </head>
@@ -28,7 +28,7 @@
                     <a href="javascript.html" target="_self" rel="noopener">JavaScript</a>
                 </li>
                 <li>
-                    <a href="#" target="_self" rel="noopener">Git</a>
+                    <a href="git.html" target="_self" rel="noopener">Git</a>
                 </li>
                 <li>
                     <a href="learningresournce.html" target="_self" rel="noopener">Learning Resources</a>
@@ -44,13 +44,14 @@
                     was a surprise to me - that people were prepared to painstakingly write HTML."
                 </p>
             </blockquote>
-            <p>—— Tim Berners-Lee</p>
+            <p class="attribution">—— Tim Berners-Lee</p>
         </div>
 
         <div class="content-intro">
             <div>
                 <h1>What is HTML?</h1>
-                <p>Some text explanation about HTML</p>
+                <p>Hyper Text Markup Language, famously known as HTML, is the makeup language used for creating Web
+                    pages. It is made up of elements that tell the browser how to display content in the webpage.</p>
             </div>
             <div>
                 <img src="./images/html.png" alt="html" width="300" height="300">
@@ -60,36 +61,52 @@
         <div class="content-materials">
             <div>
                 <h2>HTML Boilerplate</h2>
-                <p>Some Text Explanation that introduces the html boilerplate</p>
+                <p>A boilerplate is the standard base structure shared by every HTML document. It gives you starter code
+                    that forms the core foundation of a webpage, like a template everyone uses to begin an HTML project.
+                </p>
                 <div>
                     <img src="./images/html-boilerplate.png" alt="HTML Boilerplate" width="700">
-                    <!--resize this image -->
                 </div>
             </div>
             <div>
                 <h3>The <span class="font-code">&lt;!DOCTYPE html&gt;</span></h3>
-                <p>Some explanation about <span class="font-code">&lt;!DOCTYPE html&gt;</span></p>
-                <h3>The <span class="font-code">&lt;html&gt;</span> element</h3>
-                <p>Some explanation about <span class="font-code">&lt;html&gt;</span> element</p>
-                <h3>The <span class="font-code">&lt;head&gt;</span> element</h3>
-                <p>Some explanation about <span class="font-code">&lt;head&gt;</span> element</p>
-                <h3>The <span class="font-code">&lt;meta&gt;</span> element</h3>
-                <p>Some explanation about <span class="font-code">&lt;meta&gt;</span> element</p>
-                <h3>The <span class="font-code">&lt;title&gt;</span> element</h3>
-                <p>Some explanation about <span class="font-code">&lt;title&gt;</span> element</p>
-                <h3>The <span class="font-code">&lt;body&gt;</span> element</h3>
-                <p>Some explanation about <span class="font-code">&lt;body&gt;</span> element</p>
+                <p>Every HTML document must start with <span class="font-code">&lt;!DOCTYPE html&gt;</span>. This tells
+                    the browser that the document type is written in html format. </p>
+                <h3>The <span class="font-code">&lt;html&gt;</span> tag </h3>
+                <p>The <span class="font-code">&lt;html&gt; </span> element is the root element of every webpage. Your whole HTML document starts with the
+                    opening <span class="font-code">&lt;html&gt; </span>tag, wraps every other tag inside it, and ends
+                    with a closing <span class="font-code">&lt;/html&gt;</span> tag.</p>
+                <h3>The <span class="font-code">&lt;head&gt;</span> tag </h3>
+                <p>The <span class="font-code">&lt;head&gt;</span> element acts as a container for metadata and is
+                    placed between the <span class="font-code">&lt;html&gt;</span> and <span
+                        class="font-code">&lt;body&gt;</span> elements. Think of this section as the behind-the-scenes
+                    setup that controls the browser tab.</p>
+                <h3>The <span class="font-code">&lt;meta&gt;</span> tag </h3>
+                <p>The <span class="font-code">&lt;meta&gt;</span> tag is responsible for providing metadata to an HTML
+                    document. It describes information about the webpage's data.</p>
+                <p>In the example above, it declares that the character set is Unicode Transformation Format – 8-bit, or
+                    UTF-8, which is the standard for encoding text into symbols.</p>
+                <h3>The <span class="font-code">&lt;title&gt;</span> tag</h3>
+                <p>The <span class="font-code">&lt;title&gt;</span> tag that defines the title of the html document.
+                    What you write between the title tag appears in the title bar of the browser.</p>
+                <h3>The <span class="font-code">&lt;body&gt;</span> tag</h3>
+                <p>The <span class="font-code">&lt;body&gt;</span> tag is used to define the body of an HTML document.It
+                    contains everything you see on the webpage. All of the content on this webpage goes inside the <span
+                        class="font-code">&lt;body&gt;</span> tag.</p>
             </div>
         </div>
         <div class="content-additionalresources">
-                <div class="content-additionalresource-first">
-                    <h2>Need some practice?</h2>
-                    <p>Watch and follow along this video tutorial made by Kevin Powell</p>
-                </div>
-                <div class="content-additionalresource-second">
-                    <iframe width="400" height="315" src="https://www.youtube.com/embed/V8UAEoOvqFg?si=3Z_611ZbmdMz-qLq" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                </div>
+            <div class="content-additionalresource-first">
+                <h2>Need some practice?</h2>
+                <p>Watch and follow along this video tutorial made by Kevin Powell.</p>
             </div>
+            <div class="content-additionalresource-second">
+                <iframe width="400" height="315" src="https://www.youtube.com/embed/V8UAEoOvqFg?si=3Z_611ZbmdMz-qLq"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
         <div class="content-signup">
             <form action="#" method="get" id="newsLetter">
                 <fieldset>
@@ -118,7 +135,6 @@
             <p>&copy; John Karl 2026</p>
         </div>
     </footer>
-
 </body>
 
 </html>

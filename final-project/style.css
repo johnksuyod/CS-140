@@ -2,10 +2,25 @@
    outline: 2px solid red;
 } */
 
+
+li {
+  list-style: none;
+}
+
+.attribution {
+  text-align: right;
+}
+
 body,
 main {
   margin: 0;
   padding: 0;
+}
+
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 }
 
 img,
@@ -195,16 +210,16 @@ iframe {
   }
   .nav-links-container,
   .header-container,
-  .main-container-item-intro,
+  
   .main-container-item-additionalresources,
-  .main-container-item-signup,
   .content-intro,
   .content-materials,
   .content-additionalresources {
     flex-direction: column;
     align-items: center;
   }
-
+  .main-container-item-intro,
+  .main-container-item-signup,
   .content-signup {
     flex-direction: column-reverse;
   }
@@ -212,4 +227,5 @@ iframe {
   iframe {
     width: 100%;
   }
+
 }
