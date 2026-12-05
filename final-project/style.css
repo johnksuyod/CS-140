@@ -215,6 +215,7 @@ iframe {
   display: block;
   overflow: auto;
   max-width: 100%;
+  overflow-x: hidden;
 }
 @media (max-width: 600px) {
   .nav-links-container {
