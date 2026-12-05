@@ -1,24 +1,26 @@
 document.getElementById("myForm").addEventListener("submit", function (event) {
   event.preventDefault();
 
-  const name = document.getElementById("name").value;
+  const firstName = document.getElementById("firstname").value;
+  const lastName = document.getElementById("lastname").value;
   const email = document.getElementById("email").value;
+  const suggestion = document.getElementById("suggestion").value;
 
-  if (!name) {
+  if (!firstName && !lastName) {
     alert("You need a name.");
     return;
   }
-
 
   if (!email) {
     alert("You need an email.");
     return;
   }
 
-
   const formData = {
-    name: name,
+    firstName: firstName,
+    lastName: lastName,
     email: email,
+    suggestion: suggestion,
   };
 
   const xhr = new XMLHttpRequest();

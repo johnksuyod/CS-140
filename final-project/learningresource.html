@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karl.dev | Learning Resources</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./images/favicon/favicon.ico">
+</head>
+
+<body>
+    <header class="header-container">
+        <div class="header-container-item">
+            <a class="home" href="index.html" target="_self" rel="noopener">
+                <img src="./images/home.png" alt="Home" width="190" height="100">
+            </a>
+        </div>
+        <nav class="header-container-nav">
+            <ul class="nav-links-container">
+                <li>
+                    <a href="HTML.html" target="_self" rel="noopener">HTML</a>
+                </li>
+                <li>
+                    <a href="CSS.html" target="_self" rel="noopener">CSS</a>
+                </li>
+                <li>
+                    <a href="javascript.html" target="_self" rel="noopener">JavaScript</a>
+                </li>
+                <li>
+                    <a href="git.html" target="_self" rel="noopener">Git</a>
+                </li>
+                <li>
+                    <a href="learningresource.html" target="_self" rel="noopener" aria-current="page">Learning
+                        Resources</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main class="content-main-container">
+        <div class="content-table">
+            <table>
+                <caption>Learning Resources</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Learning Platform</th>
+                        <th scope="col">Best For</th>
+                        <th scope="col">Links</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Free Code Camp</td>
+                        <td>If you want a curriculum that offers certification for free and projects to build. <a
+                                href="https://www.boot.dev/blog/education/codecademy-vs-freecodecamp">(boot.dev)</a></td>
+                        <td><a href="https://www.freecodecamp.org/" target="_self" rel="noopener">freecodecamp.org</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>The Odin Project</td>
+                        <td>Offers a full roadmap to becoming a fullstack developer.<a href="https://www.theodinproject.com/about">(theodinproject)</a></td>
+                        <td><a href="https://www.theodinproject.com/" target="_self"
+                                rel="noopener">theodinproject.com</a></td>
+                    </tr>
+                    <tr>
+                        <td>MDN</td>
+                        <td>Offers a comprehensive resource for Web Development.<a href="https://developer.mozilla.org/en-US/about">(MDN)</a></td>
+                        <td><a href="https://developer.mozilla.org/" target="_self"
+                                rel="noopener">developer.mozilla.org</a></td>
+                    </tr>
+                </tbody>
+            </table>
+            <p>The table shows resources to use for learning web development. The Learning Platform column lists down
+                the platforms available online for free. The Best For column shows the best use of this platform. The
+                Links column directs you to the home page of the learning platform.</p>
+        </div>
+        <div class="main-container-item-signup">
+            <div id="message"></div>
+            <form action="processing.html" method="get" id="myForm">
+                <fieldset>
+                    <legend>Sign up form</legend>
+
+                    <div class="form-row">
+                        <label for="firstname">First Name: </label>
+                        <input id="firstname" type="text" name="firstname" placeholder="Juan">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="lastname">Last Name: </label>
+                        <input id="lastname" type="text" name="lastname" placeholder="Dela Cruz">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email: </label>
+                        <input id="email" type="email" name="email" placeholder="juandelacruz@email.com">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="suggestion">Suggestions: </label>
+                        <textarea id="suggestion" name="suggestion"></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="spacer"></div>
+                        <input type="submit" value="Sign Up!">
+                    </div>
+                </fieldset>
+            </form>
+        <div>
+            <h2>Subscribe to our Newsletter!</h2>
+            <p>Stay up to date with the latest happenings in my journey as a Computer Science student. </p>
+        </div>
+        </div>
+    </main>
+    <footer class="footer-container">
+        <div class="footer-container-item">
+            <p>&copy; John Karl 2026</p>
+        </div>
+    </footer>
+    <script src="form.js"></script>
+
+</body>
+
+</html>

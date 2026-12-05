@@ -7,7 +7,6 @@
     <title>Karl.dev | JavaScript</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="./images/favicon/favicon.ico">
-    <script src="form.js"></script>
 </head>
 
 <body>
@@ -32,7 +31,7 @@
                     <a href="git.html" target="_self" rel="noopener">Git</a>
                 </li>
                 <li>
-                    <a href="learningresournce.html" target="_self" rel="noopener">Learning Resources</a>
+                    <a href="learningresource.html" target="_self" rel="noopener">Learning Resources</a>
                 </li>
             </ul>
         </nav>
@@ -50,27 +49,28 @@
         <div class="content-intro">
             <div>
                 <h1>What is JavaScript?</h1>
-                <p>JavaScript makes the webpage interactive. It gives the webpage behavior, allowing it to respond to user actions. </p>
+                <p>JavaScript makes the webpage interactive. It gives the webpage behavior, allowing it to respond to user actions. <a href="https://www.w3schools.com/js/js_intro.asp">(w3schools)</a></p>
                 <p>The subscription form at the bottom of this webpage uses JavaScript.</p>
             </div>
             <div>
                 <img src="./images/javascript.png" alt="html" width="300" height="300">
+                <p><a href="https://share.google/x0Fitsaa8fwMyLm6e">(Wikimedia Commons, edited using Canva)</a></p>
             </div>
         </div>
 
         <div class="content-materials">
             <div>
                 <h2>How to Add JavaScript to HTML</h2>
-                <p>There are two ways to add JavaScript to your webpage. You can use Internal JavaScript or External JavaScript</p>
+                <p>There are two ways to add JavaScript to your webpage. You can use Internal JavaScript or External JavaScript </p>
                 
                 <dl>
                     <dt>Internal Java Script</dt>
-                    <dd>Add JavaScript to a webpage is by placing a <span class="font-code">&lt;script&gt;</span> tag inside the HTML file.</dd>
+                    <dd>Add JavaScript to a webpage is by placing a <span class="font-code">&lt;script&gt;</span> tag inside the HTML file.<a href="https://www.geeksforgeeks.org/javascript/what-is-external-javascript/">(geeksforgeeks)</a></dd>
                 </dl>
                 <img src="./images/internal-javascript.png" alt="Internal Java Script Example">
                 <dl>
                     <dt>External Java Script</dt>
-                    <dd>Using a separate JavaScript file and linking it to the HTML file using the src attribute of the <span class="font-code">&lt;script&gt;</span> tag </dd>
+                    <dd>Using a separate JavaScript file and linking it to the HTML file using the src attribute of the <span class="font-code">&lt;script&gt;</span> tag <a href="https://www.geeksforgeeks.org/javascript/what-is-external-javascript/">(geeksforgeeks)</a></dd>
                 </dl>
                 <img src="./images/external-javascript.png" alt="External Java Script Example">
             </div>
@@ -88,24 +88,39 @@
                 </iframe>
             </div>
         </div>
-        <div class="main-container-item-signup" id="message">
-            <form action="processing.html" method="get" id="newsLetter">
+        <div class="main-container-item-signup">
+            <div id="message"></div>
+            <form action="processing.html" method="get" id="myForm">
                 <fieldset>
-                    <legend>Sign up here!</legend>
+                    <legend>Sign up form</legend>
+
                     <div class="form-row">
-                        <label for="name">Name: </label>
-                        <input id="name" type="text" name="name">
+                        <label for="firstname">First Name: </label>
+                        <input id="firstname" type="text" name="firstname" placeholder="Juan">
                     </div>
+
+                    <div class="form-row">
+                        <label for="lastname">Last Name: </label>
+                        <input id="lastname" type="text" name="lastname" placeholder="Dela Cruz">
+                    </div>
+
                     <div class="form-row">
                         <label for="email">Email: </label>
-                        <input id="email" type="email" name="email">
+                        <input id="email" type="email" name="email" placeholder="juandelacruz@email.com">
                     </div>
-                    <div>
+
+                    <div class="form-row">
+                        <label for="suggestion">Suggestions: </label>
+                        <textarea id="suggestion" name="suggestion"></textarea>
+                    </div>
+
+                    <div class="form-row">
                         <div class="spacer"></div>
-                        <input type="submit" value="Subscribe">
+                        <input type="submit" value="Sign Up!">
                     </div>
                 </fieldset>
             </form>
+
             <div>
                 <h2>Subscribe to our Newsletter!</h2>
                 <p>Stay up to date with the latest happenings in my journey as a Computer Science student. </p>
@@ -117,6 +132,7 @@
             <p>&copy; John Karl 2026</p>
         </div>
     </footer>
+    <script src="form.js"></script>
 
 </body>
 

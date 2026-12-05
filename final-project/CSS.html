@@ -7,7 +7,6 @@
     <title>Karl.dev | CSS</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="./images/favicon/favicon.ico">
-    <script src="form.js"></script>
 </head>
 
 <body>
@@ -32,7 +31,7 @@
                     <a href="git.html" target="_self" rel="noopener">Git</a>
                 </li>
                 <li>
-                    <a href="learningresournce.html" target="_self" rel="noopener">Learning Resources</a>
+                    <a href="learningresource.html" target="_self" rel="noopener">Learning Resources</a>
                 </li>
             </ul>
         </nav>
@@ -51,30 +50,31 @@
             <div>
                 <h1>What is CSS?</h1>
                 <p>CSS (Cascading Style Sheets) is the language used to design webpages. It controls how HTML elements
-                    appear on your screen, including the visuals, design, and page layout.</p>
+                    appear on your screen, including the visuals, design, and page layout. <a href="https://www.w3schools.com/css/css_intro.asp">(w3schools)</a></p>
                 <p>In this section, we will learn the basic syntax structure and how to add CSS to an HTML document.</p>
             </div>
             <div>
                 <img src="./images/css.png" alt="html" width="300" height="300">
+                <p><a href="https://share.google/VWLOQbylGouVKTZsb">(Ariful Ahsan, edited using Canva)</a></p>
             </div>
         </div>
 
         <div class="content-materials">
             <div>
                 <h2>CSS Syntax Structure</h2>
-                <img src="./images/css-syntax-structure.png" alt="CSS Syntax Structure" width="100%">
+                <img src="./images/css-syntax-structure.png" alt="CSS Syntax Structure">
                 <dl>
                     <dt>Selector</dt>
                     <dd>Selectors are used to target the HTML elements you want to style. There are different types of
-                        selectors; if you want to know more about them, check out the video at the end of this webpage.
+                        selectors; if you want to know more about them, check out the video at the end of this webpage.<a href="https://www.theodinproject.com/lessons/foundations-intro-to-css">(top)</a>
                     </dd>
                     <dt>Property</dt>
                     <dd>A property is the parameter that lets you style the selected HTML element in a specific manner.
                         In the image above, the <span class="font-code">font-family</span> property was used to set the
-                        font.</dd>
+                        font.<a href="https://www.theodinproject.com/lessons/foundations-intro-to-css">(top)</a></dd>
                     <dt>Value</dt>
                     <dd>The value can take several forms, depending on the property that was selected. It could be a
-                        number, a keyword, a function, or a combination of values. Some use units, while others don't.
+                        number, a keyword, a function, or a combination of values. Some use units, while others don't.<a href="https://www.theodinproject.com/lessons/foundations-intro-to-css">(top)</a>
                     </dd>
                 </dl>
                 <h2>Adding CSS to HTML</h2>
@@ -88,24 +88,25 @@
             <div>
                 <h3 id="externalcss">External CSS</h3>
                 <div>
-                    <img src="./images/external-css.png" alt="external css example" width="100%">
+                    <img src="./images/external-css.png" alt="external css example">
                 </div>
                 <p>We can use external CSS by linking an external CSS file to an HTML document using the <span
                         class="font-code">&lt;link&gt;</span> tag and adding it inside the <span
-                        class="font-code">&lt;head&gt;</span> element.</p>
+                        class="font-code">&lt;head&gt;</span> element.<a href="https://www.w3schools.com/html/html_css.asp">(w3schools)</a></p>
 
                 <h3 id="internalcss">Internal CSS</h3>
                 <div>
-                    <img src="./images/internal-css.png" alt="external css example" width="100%">
+                    <img src="./images/internal-css.png" alt="external css example">
                 </div>
                 <p>We can use internal CSS by adding a <span class="font-code">&lt;style&gt;</span> element inside the
-                    <span class="font-code">&lt;head&gt;</span> element.</p>
+                    <span class="font-code">&lt;head&gt;</span> element.<a href="https://www.w3schools.com/html/html_css.asp">(w3schools)</a>
+                </p>
 
                 <h3 id="inlinecss">Inline CSS</h3>
                 <div>
-                    <img src="./images/inline-css.png" alt="inline css example" width="100%">
+                    <img src="./images/inline-css.png" alt="inline css example">
                 </div>
-                <p>Inline CSS is CSS added directly inside an HTML element..</p>
+                <p>Inline CSS is CSS added directly inside an HTML element.<a href="https://www.w3schools.com/html/html_css.asp">(w3schools)</a></p>
 
             </div>
         </div>
@@ -121,24 +122,39 @@
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </div>
-        <div class="main-container-item-signup" id="message">
-            <form action="processing.html" method="get" id="newsLetter">
+        <div class="main-container-item-signup">
+            <div id="message"></div>
+            <form action="processing.html" method="get" id="myForm">
                 <fieldset>
-                    <legend>Sign up here!</legend>
+                    <legend>Sign up form</legend>
+
                     <div class="form-row">
-                        <label for="name">Name: </label>
-                        <input id="name" type="text" name="name">
+                        <label for="firstname">First Name: </label>
+                        <input id="firstname" type="text" name="firstname" placeholder="Juan">
                     </div>
+
+                    <div class="form-row">
+                        <label for="lastname">Last Name: </label>
+                        <input id="lastname" type="text" name="lastname" placeholder="Dela Cruz">
+                    </div>
+
                     <div class="form-row">
                         <label for="email">Email: </label>
-                        <input id="email" type="email" name="email">
+                        <input id="email" type="email" name="email" placeholder="juandelacruz@email.com">
                     </div>
-                    <div>
+
+                    <div class="form-row">
+                        <label for="suggestion">Suggestions: </label>
+                        <textarea id="suggestion" name="suggestion"></textarea>
+                    </div>
+
+                    <div class="form-row">
                         <div class="spacer"></div>
-                        <input type="submit" value="Subscribe">
+                        <input type="submit" value="Sign Up!">
                     </div>
                 </fieldset>
             </form>
+
             <div>
                 <h2>Subscribe to our Newsletter!</h2>
                 <p>Stay up to date with the latest happenings in my journey as a Computer Science student. </p>
@@ -150,7 +166,7 @@
             <p>&copy; John Karl 2026</p>
         </div>
     </footer>
-
+    <script src="form.js"></script>
 </body>
 
 </html>

@@ -7,7 +7,6 @@
     <title>Karl.dev | HTML</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="./images/favicon/favicon.ico">
-    <script src="form.js"></script>
 </head>
 
 <body>
@@ -32,7 +31,7 @@
                     <a href="git.html" target="_self" rel="noopener">Git</a>
                 </li>
                 <li>
-                    <a href="learningresournce.html" target="_self" rel="noopener">Learning Resources</a>
+                    <a href="learningresource.html" target="_self" rel="noopener">Learning Resources</a>
                 </li>
             </ul>
         </nav>
@@ -52,10 +51,11 @@
             <div>
                 <h1>What is HTML?</h1>
                 <p>Hyper Text Markup Language, famously known as HTML, is the makeup language used for creating Web
-                    pages. It is made up of elements that tell the browser how to display content in the webpage.</p>
+                    pages. It is made up of elements that tell the browser how to display content in the webpage. <a href="https://www.w3schools.com/html/html_intro.asp">(w3schools)</a></p>
             </div>
             <div>
                 <img src="./images/html.png" alt="html" width="300" height="300">
+                <p><a href="https://share.google/Q6vUKMeuq3kwwmL8B">(Harsh Tewari, edited using Canva)</a></p>
             </div>
         </div>
 
@@ -63,7 +63,7 @@
             <div>
                 <h2>HTML Boilerplate</h2>
                 <p>A boilerplate is the standard base structure shared by every HTML document. It gives you starter code
-                    that forms the core foundation of a webpage, like a template everyone uses to begin an HTML project.
+                    that forms the core foundation of a webpage, like a template everyone uses to begin an HTML project. <a href="https://www.theodinproject.com/lessons/foundations-html-boilerplate">(top)</a>
                 </p>
                 <div>
                     <img src="./images/html-boilerplate.png" alt="HTML Boilerplate" width="700">
@@ -72,28 +72,28 @@
             <div>
                 <h3>The <span class="font-code">&lt;!DOCTYPE html&gt;</span></h3>
                 <p>Every HTML document must start with <span class="font-code">&lt;!DOCTYPE html&gt;</span>. This tells
-                    the browser that the document type is written in html format. </p>
+                    the browser that the document type is written in html format. <a href="https://www.theodinproject.com/lessons/foundations-html-boilerplate">(top)</a></p>
                 <h3>The <span class="font-code">&lt;html&gt;</span> tag </h3>
                 <p>The <span class="font-code">&lt;html&gt; </span> element is the root element of every webpage. Your whole HTML document starts with the
                     opening <span class="font-code">&lt;html&gt; </span>tag, wraps every other tag inside it, and ends
-                    with a closing <span class="font-code">&lt;/html&gt;</span> tag.</p>
+                    with a closing <span class="font-code">&lt;/html&gt;</span> tag. <a href="https://www.theodinproject.com/lessons/foundations-html-boilerplate">(top)</a></p>
                 <h3>The <span class="font-code">&lt;head&gt;</span> tag </h3>
                 <p>The <span class="font-code">&lt;head&gt;</span> element acts as a container for metadata and is
                     placed between the <span class="font-code">&lt;html&gt;</span> and <span
                         class="font-code">&lt;body&gt;</span> elements. Think of this section as the behind-the-scenes
-                    setup that controls the browser tab.</p>
+                    setup that controls the browser tab.<a href="https://www.theodinproject.com/lessons/foundations-html-boilerplate">(top)</a></p>
                 <h3>The <span class="font-code">&lt;meta&gt;</span> tag </h3>
                 <p>The <span class="font-code">&lt;meta&gt;</span> tag is responsible for providing metadata to an HTML
-                    document. It describes information about the webpage's data.</p>
-                <p>In the example above, it declares that the character set is Unicode Transformation Format – 8-bit, or
+                    document. It describes information about the webpage's data.<a href="https://www.theodinproject.com/lessons/foundations-html-boilerplate">(top)</a></p>
+                <p>In the example above, it declares that the character set is Unicode Transformation Format 8-bit, or
                     UTF-8, which is the standard for encoding text into symbols.</p>
                 <h3>The <span class="font-code">&lt;title&gt;</span> tag</h3>
                 <p>The <span class="font-code">&lt;title&gt;</span> tag that defines the title of the html document.
-                    What you write between the title tag appears in the title bar of the browser.</p>
+                    What you write between the title tag appears in the title bar of the browser.<a href="https://www.theodinproject.com/lessons/foundations-html-boilerplate">(top)</a></p>
                 <h3>The <span class="font-code">&lt;body&gt;</span> tag</h3>
                 <p>The <span class="font-code">&lt;body&gt;</span> tag is used to define the body of an HTML document.It
                     contains everything you see on the webpage. All of the content on this webpage goes inside the <span
-                        class="font-code">&lt;body&gt;</span> tag.</p>
+                        class="font-code">&lt;body&gt;</span> tag.<a href="https://www.theodinproject.com/lessons/foundations-html-boilerplate">(top)</a></p>
             </div>
         </div>
         <div class="content-additionalresources">
@@ -108,24 +108,39 @@
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </div>
-        <div class="main-container-item-signup" id="message">
-            <form action="processing.html" method="get" id="newsLetter">
+       <div class="main-container-item-signup">
+            <div id="message"></div>
+            <form action="processing.html" method="get" id="myForm">
                 <fieldset>
-                    <legend>Sign up here!</legend>
+                    <legend>Sign up form</legend>
+
                     <div class="form-row">
-                        <label for="name">Name: </label>
-                        <input id="name" type="text" name="name">
+                        <label for="firstname">First Name: </label>
+                        <input id="firstname" type="text" name="firstname" placeholder="Juan">
                     </div>
+
+                    <div class="form-row">
+                        <label for="lastname">Last Name: </label>
+                        <input id="lastname" type="text" name="lastname" placeholder="Dela Cruz">
+                    </div>
+
                     <div class="form-row">
                         <label for="email">Email: </label>
-                        <input id="email" type="email" name="email">
+                        <input id="email" type="email" name="email" placeholder="juandelacruz@email.com">
                     </div>
-                    <div>
+
+                    <div class="form-row">
+                        <label for="suggestion">Suggestions: </label>
+                        <textarea id="suggestion" name="suggestion"></textarea>
+                    </div>
+
+                    <div class="form-row">
                         <div class="spacer"></div>
-                        <input type="submit" value="Subscribe">
+                        <input type="submit" value="Sign Up!">
                     </div>
                 </fieldset>
             </form>
+
             <div>
                 <h2>Subscribe to our Newsletter!</h2>
                 <p>Stay up to date with the latest happenings in my journey as a Computer Science student. </p>
@@ -137,6 +152,7 @@
             <p>&copy; John Karl 2026</p>
         </div>
     </footer>
+    <script src="form.js"></script>
 </body>
 
 </html>

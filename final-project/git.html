@@ -7,7 +7,6 @@
     <title>Karl.dev | Git</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="./images/favicon/favicon.ico">
-    <script src="form.js"></script>
 </head>
 
 <body>
@@ -32,7 +31,7 @@
                     <a href="git.html" target="_self" rel="noopener" aria-current="page">Git</a>
                 </li>
                 <li>
-                    <a href="learningresournce.html" target="_self" rel="noopener">Learning Resources</a>
+                    <a href="learningresource.html" target="_self" rel="noopener">Learning Resources</a>
                 </li>
             </ul>
         </nav>
@@ -52,10 +51,10 @@
                 <h1>What is Git?</h1>
                 <p>Git is a save button for your files (HTML, CSS, JavaScript) and directories (folders). It is a
                     version control system, a tool that tracks changes to your files over time. You can view past
-                    versions and correct mistakes.</p>
+                    versions and correct mistakes. <a href="https://www.theodinproject.com/lessons/foundations-introduction-to-git" target="_blank" rel="noopener">(top)</a></p>
             </div>
             <div>
-                <img src="./images/git.png" alt="html" width="300" height="300">
+                <img src="./images/git.png" alt="Git logo" width="300" height="300">
             </div>
         </div>
 
@@ -63,33 +62,30 @@
             <div>
                 <h2>Basic Git Commands</h2>
                 <p>We will familiarize ourselves with the basic git commands. These are the commands that we will use
-                    most of the time. </p>
+                    most of the time.</p>
                 <dl>
                     <dt>
-                        <h3><span class="font-code">git status</span></h3>
+                        <span class="font-code">git status</span>
                     </dt>
-                    <dd><span class="font-code">git status</span> shows the status of the working tree. </h3>
-                    </dd>
+                    <dd><span class="font-code">git status</span> shows the status of the working tree. <a href="https://git-scm.com/docs/git-status" target="_blank" rel="noopener">(git)</a></dd>
                     <dt>
-                        <h3><span class="font-code">git add .</span></h3>
+                        <span class="font-code">git add .</span>
                     </dt>
-                    <dd><span class="font-code">git add .</span> is used to add file contents to the index</dd>
+                    <dd><span class="font-code">git add .</span> is used to add file contents to the index. <a href="https://git-scm.com/docs/git-add" target="_blank" rel="noopener">(git)</a></dd>
                     <dt>
-                        <h3><span class="font-code">git commit</span></h3>
+                        <span class="font-code">git commit</span>
                     </dt>
                     <dd><span class="font-code">git commit</span> is used to record the changes you have made in the
-                        repository.</dd>
+                        repository. <a href="https://git-scm.com/docs/git-commit" target="_blank" rel="noopener">(git)</a></dd>
                     <dt>
-                        <h3><span class="font-code">git pull</span></h3>
+                        <span class="font-code">git pull</span>
                     </dt>
                     <dd><span class="font-code">git pull</span> is used to download new changes from another repository
-                        or branch and merges them into your current branch. </dd>
+                        or branch and merges them into your current branch. <a href="https://git-scm.com/docs/git-pull" target="_blank" rel="noopener">(git)</a></dd>
                     <dt>
-                        <h3><span class="font-code">git push</span></h3>
+                        <span class="font-code">git push</span>
                     </dt>
-                    <dd><span class="font-code">git push</span> is used to upload your local commits and branch to
-                        another repository</dd>.
-
+                    <dd><span class="font-code">git push</span> is used to upload your local commits and branch to another repository. <a href="https://git-scm.com/docs/git-push" target="_blank" rel="noopener">(git)</a></dd>
                 </dl>
             </div>
         </div>
@@ -105,27 +101,42 @@
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </div>
-        <div class="main-container-item-signup" id="message">
-            <form action="processing.html" method="get" id="newsLetter">
+        <div class="main-container-item-signup">
+            <div id="message"></div>
+            <form action="processing.html" method="get" id="myForm">
                 <fieldset>
-                    <legend>Sign up here!</legend>
+                    <legend>Sign up form</legend>
+
                     <div class="form-row">
-                        <label for="name">Name: </label>
-                        <input id="name" type="text" name="name">
+                        <label for="firstname">First Name: </label>
+                        <input id="firstname" type="text" name="firstname" placeholder="Juan">
                     </div>
+
+                    <div class="form-row">
+                        <label for="lastname">Last Name: </label>
+                        <input id="lastname" type="text" name="lastname" placeholder="Dela Cruz">
+                    </div>
+
                     <div class="form-row">
                         <label for="email">Email: </label>
-                        <input id="email" type="email" name="email">
+                        <input id="email" type="email" name="email" placeholder="juandelacruz@email.com">
                     </div>
-                    <div>
+
+                    <div class="form-row">
+                        <label for="suggestion">Suggestions: </label>
+                        <textarea id="suggestion" name="suggestion"></textarea>
+                    </div>
+
+                    <div class="form-row">
                         <div class="spacer"></div>
-                        <input type="submit" value="Subscribe">
+                        <input type="submit" value="Sign Up!">
                     </div>
                 </fieldset>
             </form>
+
             <div>
                 <h2>Subscribe to our Newsletter!</h2>
-                <p>Stay up to date with the latest happenings in my journey as a Computer Science student. </p>
+                <p>Stay up to date with the latest happenings in my journey as a Computer Science student.</p>
             </div>
         </div>
     </main>
@@ -134,7 +145,7 @@
             <p>&copy; John Karl 2026</p>
         </div>
     </footer>
-
+    <script src="form.js"></script>
 </body>
 
 </html>

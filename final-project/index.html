@@ -7,7 +7,6 @@
     <title>Karl.dev</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="./images/favicon/favicon.ico">
-    <script src="form.js"></script>
 </head>
 
 <body>
@@ -23,7 +22,7 @@
                 <li><a href="CSS.html" target="_self" rel="noopener">CSS</a></li>
                 <li><a href="javascript.html" target="_self" rel="noopener">JavaScript</a></li>
                 <li><a href="git.html" target="_self" rel="noopener">Git</a></li>
-                <li><a href="learningresournce.html" target="_self" rel="noopener">Learning Resources</a></li>
+                <li><a href="learningresource.html" target="_self" rel="noopener">Learning Resources</a></li>
             </ul>
         </nav>
     </header>
@@ -32,11 +31,17 @@
         <div class="main-container-item-intro">
             <div class="main-container-item-intro-first">
                 <h1>Introduction to Web Development</h1>
-                <p>Web development is the process of building and maintaining webpages and web apps. It encompasses several fields: front-end development, back-end development, and full-stack development. Front-end developers are responsible for the user interface and client-side code. In other words, they are responsible for what you see on the screen when you open a webpage. Back-end developers are responsible for the infrastructure behind a website; they write server-side code. Full-stack developers are responsible for building both the front end and back end.</p>
+                <p>Web development is the process of building and maintaining webpages and web apps. It encompasses
+                    several fields: front-end development, back-end development, and full-stack development. Front-end
+                    developers are responsible for the user interface and client-side code. In other words, they are
+                    responsible for what you see on the screen when you open a webpage. Back-end developers are
+                    responsible for the infrastructure behind a website; they write server-side code. Full-stack
+                    developers are responsible for building both the front end and back end. <a href="https://en.wikipedia.org/wiki/Web_development">(wikipedia)</a></p>
                 <p>In this webpage we will explore introductory programming languages used in front end development</p>
             </div>
             <div class="main-container-item-intro-second">
                 <img src="./images/webdevelopment.jpg" alt="web development">
+                <p><a href="https://www.thebluediamondgallery.com/tablet/w/web-developer.html">(The Blue Diamond Gallery)</a></p>
             </div>
         </div>
 
@@ -49,7 +54,8 @@
                     </a>
                     <figcaption>
                         <h2>HTML</h2>
-                        <p>HTML is the basic building block of webpages. It is responsible for the structure of web content. It is often likened to a human skeleton that gives a body its basic shape. </p>
+                        <p>HTML is the basic building block of webpages. It is responsible for the structure of web
+                            content. It is often likened to a human skeleton that gives a body its basic shape. <a href="https://share.google/Q6vUKMeuq3kwwmL8B">(Harsh Tewari, edited using Canva)</a></p>
                     </figcaption>
                 </figure>
             </article>
@@ -60,7 +66,8 @@
                     </a>
                     <figcaption>
                         <h2>CSS</h2>
-                        <p>CSS is the language used to style a webpage This allows you to control how the HTML elements look in a browser. It handles visual design.</p>
+                        <p>CSS is the language used to style a webpage This allows you to control how the HTML elements
+                            look in a browser. It handles visual design. <a href="https://share.google/VWLOQbylGouVKTZsb">(Ariful Ahsan, edited using Canva)</a></p>
                     </figcaption>
                 </figure>
             </article>
@@ -71,7 +78,8 @@
                     </a>
                     <figcaption>
                         <h2>JavaScript</h2>
-                        <p>JavaScript is the language used to make webpages interactive and dynamic; it works alongside HTML and CSS.</p>
+                        <p>JavaScript is the language used to make webpages interactive and dynamic; it works alongside
+                            HTML and CSS. <a href="https://share.google/x0Fitsaa8fwMyLm6e">(Wikimedia Commons, edited using Canva)</a></p>
                     </figcaption>
                 </figure>
             </article>
@@ -82,7 +90,8 @@
                     </a>
                     <figcaption>
                         <h2>Git</h2>
-                        <p>Git is the save button for your files and directories. It is a version control software system capable of managing versions of source code or data.</p>
+                        <p>Git is the save button for your files and directories. It is a version control software
+                            system capable of managing versions of source code or data. <a href="https://share.google/Xz033OJhdfXypy2Jd">(Devian Art)</a></p>
                     </figcaption>
                 </figure>
             </article>
@@ -99,24 +108,39 @@
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
         </div>
-        <div class="main-container-item-signup" id="message">
+        <div class="main-container-item-signup">
+            <div id="message"></div>
             <form action="processing.html" method="get" id="myForm">
                 <fieldset>
-                    <legend>Sign up here!</legend>
+                    <legend>Sign up form</legend>
+
                     <div class="form-row">
-                        <label for="name">Name: </label>
-                        <input id="name" type="text" name="name">
+                        <label for="firstname">First Name: </label>
+                        <input id="firstname" type="text" name="firstname" placeholder="Juan">
                     </div>
+
+                    <div class="form-row">
+                        <label for="lastname">Last Name: </label>
+                        <input id="lastname" type="text" name="lastname" placeholder="Dela Cruz">
+                    </div>
+
                     <div class="form-row">
                         <label for="email">Email: </label>
-                        <input id="email" type="email" name="email">
+                        <input id="email" type="email" name="email" placeholder="juandelacruz@email.com">
                     </div>
-                    <div>
+
+                    <div class="form-row">
+                        <label for="suggestion">Suggestions: </label>
+                        <textarea id="suggestion" name="suggestion"></textarea>
+                    </div>
+
+                    <div class="form-row">
                         <div class="spacer"></div>
-                        <input type="submit" value="Subscribe!">
+                        <input type="submit" value="Sign Up!">
                     </div>
                 </fieldset>
             </form>
+
             <div>
                 <h2>Subscribe to our Newsletter!</h2>
                 <p>Stay up to date with the latest happenings in my journey as a Computer Science student. </p>
@@ -128,6 +152,7 @@
             <p>&copy; John Karl 2026</p>
         </div>
     </footer>
+    <script src="form.js"></script>
 
 </body>
 

@@ -11,7 +11,7 @@ document.getElementById("myForm").addEventListener("submit", function (event) {
   const termsAndConditions = document.getElementById("conditions").checked;
   const suggestion = document.getElementById("suggestion").value;
 
-  if (!firstName || !lastName) {
+  if (!firstName && !lastName) {
     alert("You need a name.");
     return;
   }
